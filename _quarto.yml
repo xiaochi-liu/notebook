@@ -1,0 +1,35 @@
+project:
+  type: website
+
+website:
+  title: "Notebook"
+  site-url: https://xiaochi-liu.github.io/notebook/
+  navbar:
+    background: primary
+    search: true
+    left:
+      - href: index.qmd
+        text: Notes
+      - talks.qmd
+      - about.qmd
+  page-navigation: true
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
+    css: styles.css
+    toc: true
+    grid:
+      body-width: 760px   # narrower text column, easier to read
+    code-copy: true
+    link-external-newwindow: true
+    # Ask search engines not to list this site (it is still public by link)
+    include-in-header:
+      text: '<meta name="robots" content="noindex, nofollow">'
+
+# Re-run code in a note only when that note changes,
+# so old notes keep their results and the site builds fast.
+execute:
+  freeze: auto

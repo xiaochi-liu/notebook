@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+// Muted green palette, light mode, on an eye-care green background
+$primary:     #4f7560;   // sage (slightly deeper for contrast on green bg)
+$secondary:   #7d8f81;
+$body-bg:     #C7EDCC;   // eye-care green
+$body-color:  #2b3a2f;
+$link-color:  #2f5d44;
+$navbar-bg:   #4a6e57;
+$navbar-fg:   #f3f6f2;
+$code-color:  #2f5d44;
+$code-bg:     #b8e0be;
+$input-bg:    #d6f2da;
+
+// Readability
+$font-size-base:   1.05rem;
+$line-height-base: 1.7;
+
+/*-- scss:rules --*/
+.navbar-brand, .navbar-title { font-weight: 600; }
+// Code blocks and tables slightly darker than the page so they stand out
+div.sourceCode, pre.sourceCode { background-color: #b8e0be; }
+.table { --bs-table-bg: transparent; }

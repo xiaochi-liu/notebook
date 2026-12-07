@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+// Muted green palette, dark mode
+$primary:     #86a88f;
+$secondary:   #6f7d73;
+$body-bg:     #1d2320;
+$body-color:  #dbe3dc;
+$link-color:  #9fc2a8;
+$navbar-bg:   #2e3f34;
+$navbar-fg:   #e3ebe4;
+$code-color:  #a9c9b1;
+
+// Readability
+$font-size-base:   1.05rem;
+$line-height-base: 1.7;
+
+/*-- scss:rules --*/
+.navbar-brand, .navbar-title { font-weight: 600; }

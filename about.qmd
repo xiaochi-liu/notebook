@@ -1,0 +1,7 @@
+---
+title: "About"
+toc: false
+---
+
+My personal notebook for knowledge management. Every note is a `.qmd` file in
+`notes/`. See [How to use this notebook](notes/2026-12-07-how-to-use-this-notebook.qmd).

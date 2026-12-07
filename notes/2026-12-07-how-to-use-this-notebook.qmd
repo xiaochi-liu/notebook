@@ -1,0 +1,45 @@
+---
+title: "How to use this notebook"
+description: "Creating, organising and finding notes."
+date: 2026-12-07
+categories: [Meta]
+---
+
+# Create a note
+
+In the RStudio console:
+
+```r
+source("R/new_note.R")
+new_note("Mixed models in lme4", categories = c("statistics", "R"))
+```
+
+This creates `notes/YYYY-MM-DD-mixed-models-in-lme4.qmd` with the header
+filled in, and opens it. You can also copy any existing note and edit its header.
+
+# Header fields
+
+| Field         | Used for                                   |
+|---------------|--------------------------------------------|
+| `title`       | Note title in the list and on the page     |
+| `date`        | Sorting; newest first on the home page     |
+| `categories`  | Tags. Click one on the home page to filter |
+| `description` | One-line summary shown in the list         |
+
+# Organise
+
+- Use **categories** as tags. A note can have several.
+- Subfolders such as `notes/statistics/` are optional. The home page lists
+  notes from every subfolder.
+- To link one note to another, use a relative link to the `.qmd` file:
+  [this note](2026-12-07-how-to-use-this-notebook.qmd).
+
+# Review
+
+- Run `quarto preview` in the Terminal, or click **Render** in RStudio.
+- The search box (top right) searches the full text of every note.
+
+::: {.callout-tip}
+Code chunks run once and their results are saved in `_freeze/`.
+A note's code runs again only when you edit that note.
+:::

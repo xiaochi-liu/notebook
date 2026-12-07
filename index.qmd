@@ -1,0 +1,14 @@
+---
+title: "Notes"
+toc: false
+listing:
+  contents: "notes/**/*.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, categories, description]
+  categories: true
+  filter-ui: true
+  sort-ui: true
+  page-size: 50
+  date-format: "YYYY-MM-DD"
+---
