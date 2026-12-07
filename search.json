@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "notes/2026-12-07-how-to-use-this-notebook.html",
+    "href": "notes/2026-12-07-how-to-use-this-notebook.html",
+    "title": "How to use this notebook",
+    "section": "",
+    "text": "Create a note\nIn the RStudio console:\nsource(\"R/new_note.R\")\nnew_note(\"Mixed models in lme4\", categories = c(\"statistics\", \"R\"))\nThis creates notes/YYYY-MM-DD-mixed-models-in-lme4.qmd with the header filled in, and opens it. You can also copy any existing note and edit its header.\n\n\nHeader fields\n\n\n\nField\nUsed for\n\n\n\n\ntitle\nNote title in the list and on the page\n\n\ndate\nSorting; newest first on the home page\n\n\ncategories\nTags. Click one on the home page to filter\n\n\ndescription\nOne-line summary shown in the list\n\n\n\n\n\nOrganise\n\nUse categories as tags. A note can have several.\nSubfolders such as notes/statistics/ are optional. The home page lists notes from every subfolder.\nTo link one note to another, use a relative link to the .qmd file: this note.\n\n\n\nReview\n\nRun quarto preview in the Terminal, or click Render in RStudio.\nThe search box (top right) searches the full text of every note.\n\n\n\n\n\n\n\nTip\n\n\n\nCode chunks run once and their results are saved in _freeze/. A note’s code runs again only when you edit that note."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "My personal notebook for knowledge management. Every note is a .qmd file in notes/. See How to use this notebook."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nCategories\n\n\n\nDescription\n\n\n\n\n\n\n\n\n2026-12-07\n\n\nHow to use this notebook\n\n\nMeta\n\n\nCreating, organising and finding notes.\n\n\n\n\n\n\n2026-12-07\n\n\nThis is a test\n\n\nTest\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "notes/2026-12-07-this-is-a-test.html",
+    "href": "notes/2026-12-07-this-is-a-test.html",
+    "title": "This is a test",
+    "section": "",
+    "text": "Hello, how are you goign?"
+  }
+]
