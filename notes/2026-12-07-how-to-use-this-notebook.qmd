@@ -39,6 +39,21 @@ filled in, and opens it. You can also copy any existing note and edit its header
 - Run `quarto preview` in the Terminal, or click **Render** in RStudio.
 - The search box (top right) searches the full text of every note.
 
+## Publish
+
+The site is online at <https://xiaochi-liu.github.io/notebook/>.
+To update it, run in the Terminal:
+
+```bash
+git add -A && git commit -m "Update notes" && git push   # back up the source
+quarto publish gh-pages --no-prompt                      # update the website
+```
+
+::: {.callout-warning}
+The site and the source repo are **public**. Don't put anything private in a
+note. Deleted text stays visible in the git history.
+:::
+
 ::: {.callout-tip}
 Code chunks run once and their results are saved in `_freeze/`.
 A note's code runs again only when you edit that note.
