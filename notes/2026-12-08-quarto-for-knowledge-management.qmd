@@ -1,0 +1,22 @@
+---
+title: "Quarto for Knowledge Management"
+description: ""
+date: 2026-12-08
+categories: [Quarto, R]
+---
+
+![](images/clipboard-4142148455.png)
+
+Quarto website
+
+Search
+
+Listings & Search
+
+research graphics
+
+![](images/clipboard-1654066671.png)
+
+github.com/cynthiahqy/positconf2024
+
+setup password: static encrypter
