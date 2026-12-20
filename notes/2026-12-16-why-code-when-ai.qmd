@@ -1,0 +1,9 @@
+---
+title: "Why Code When AI"
+description: ""
+date: 2026-12-16
+categories: [R]
+---
+
+
+Still testing
