@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "notes/2026-12-16-why-code-when-ai.html",
+    "href": "notes/2026-12-16-why-code-when-ai.html",
+    "title": "Why Code When AI",
+    "section": "",
+    "text": "Still testing"
+  },
+  {
+    "objectID": "notes/2026-12-07-this-is-a-test.html",
+    "href": "notes/2026-12-07-this-is-a-test.html",
+    "title": "This is a test",
+    "section": "",
+    "text": "Hello, how are you goign?"
+  },
+  {
+    "objectID": "notes/2026-12-08-quarto-for-knowledge-management.html",
+    "href": "notes/2026-12-08-quarto-for-knowledge-management.html",
+    "title": "Quarto for Knowledge Management",
+    "section": "",
+    "text": "Quarto website\nSearch\nListings & Search\nresearch graphics\n\ngithub.com/cynthiahqy/positconf2024\nsetup password: static encrypter"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nCategories\n\n\n\nDescription\n\n\n\n\n\n\n\n\n2026-12-16\n\n\nWhy Code When AI\n\n\nR\n\n\n\n\n\n\n\n\n\n2026-12-08\n\n\nGeoscience Australia Showcase 2026\n\n\nGeospatial\n\n\n\n\n\n\n\n\n\n2026-12-08\n\n\nQuarto for Knowledge Management\n\n\nQuarto, R\n\n\n\n\n\n\n\n\n\n2026-12-07\n\n\nHow to use this notebook\n\n\nMeta\n\n\nCreating, organising and finding notes.\n\n\n\n\n\n\n2026-12-07\n\n\nThis is a test\n\n\nTest\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "My personal notebook for knowledge management. Every note is a .qmd file in notes/. See How to use this notebook."
+  },
+  {
+    "objectID": "notes/2026-12-08-geoscience-australia-showcase-2026.html",
+    "href": "notes/2026-12-08-geoscience-australia-showcase-2026.html",
+    "title": "Geoscience Australia Showcase 2026",
+    "section": "",
+    "text": "Digital Atlas\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Australia’s seabed\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nScience for communities\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPositioning\n\n\n\n\n\n\n\n\n\n\n\n\nEarth Analysis\n\n\n\n\n\n\n\n\n\n\n\n\nMining\n\n\n\n\n\n\n\n\nContact"
+  },
+  {
+    "objectID": "notes/2026-12-07-how-to-use-this-notebook.html",
+    "href": "notes/2026-12-07-how-to-use-this-notebook.html",
+    "title": "How to use this notebook",
+    "section": "",
+    "text": "In the RStudio console:\nsource(\"R/new_note.R\")\nnew_note(\"Mixed models in lme4\", categories = c(\"statistics\", \"R\"))\nThis creates notes/YYYY-MM-DD-mixed-models-in-lme4.qmd with the header filled in, and opens it. You can also copy any existing note and edit its header."
+  },
+  {
+    "objectID": "notes/2026-12-07-how-to-use-this-notebook.html#publish",
+    "href": "notes/2026-12-07-how-to-use-this-notebook.html#publish",
+    "title": "How to use this notebook",
+    "section": "Publish",
+    "text": "Publish\nThe site is online at https://xiaochi-liu.github.io/notebook/. To update it, run in the Terminal:\ngit add -A && git commit -m \"Update notes\" && git push   # back up the source\nquarto publish gh-pages --no-prompt                      # update the website\n\n\n\n\n\n\nWarning\n\n\n\nThe site and the source repo are public. Don’t put anything private in a note. Deleted text stays visible in the git history.\n\n\n\n\n\n\n\n\nTip\n\n\n\nCode chunks run once and their results are saved in _freeze/. A note’s code runs again only when you edit that note."
+  }
+]
